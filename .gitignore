@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+
+# Papers and anything built from them stay local
+data/
+index/
+storage/
